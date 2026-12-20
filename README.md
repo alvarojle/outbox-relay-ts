@@ -1,5 +1,6 @@
 # outbox-relay-ts
 
+[![npm version](https://img.shields.io/npm/v/outbox-relay-ts.svg)](https://www.npmjs.com/package/outbox-relay-ts)
 [![CI](https://github.com/alvarojle/outbox-relay-ts/actions/workflows/ci.yml/badge.svg)](https://github.com/alvarojle/outbox-relay-ts/actions/workflows/ci.yml)
 [![Node 20+](https://img.shields.io/badge/node-20+-339933.svg)](https://nodejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6.svg)](https://www.typescriptlang.org/)
@@ -21,7 +22,7 @@ Designed for reliable delivery of webhooks, WhatsApp/email notifications, paymen
 ## Installation
 
 ```bash
-npm install github:alvarojle/outbox-relay-ts
+npm install outbox-relay-ts
 ```
 
 ## Quick Start
